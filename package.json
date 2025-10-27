@@ -1,0 +1,26 @@
+{
+  "name": "openai",
+  "version": "1.0.0",
+  "description": "fun with openAi",
+  "keywords": [
+    "llm",
+    "api"
+  ],
+  "license": "ISC",
+  "author": "Ivan",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "openai": "^6.6.0"
+  },
+  "devDependencies": {
+    "vite": "^7.1.11"
+  }
+}
